@@ -1,4 +1,13 @@
-# Simple Download Manager
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
+  <img src="docs/assets/banner-light.svg" width="100%" alt="Simple Download Manager">
+</picture>
+
+[![CI](https://github.com/yousefsassy/Simple-download-manager/actions/workflows/ci.yml/badge.svg)](https://github.com/yousefsassy/Simple-download-manager/actions/workflows/ci.yml)
+
+**[Features](#features) · [Tech Stack](#tech-stack) · [Architecture](#architecture) · [Setup](#setup) · [Run](#run) · [Test](#test)**
+
+> **My role:** Sole author.
 
 Simple Download Manager (SDM) is a Python desktop application inspired by IDM and XDM. It demonstrates HTTP Range requests, multithreaded segmented downloads, pause/resume behavior, retries, progress monitoring, and persistent download history.
 
